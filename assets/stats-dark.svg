@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
 <title id="title">GitHub activity for Dima Aratin</title>
-<desc id="desc">2930 contributions in 365 days, 158 publicly indexed commits, 7 non-fork public repositories and 11 public pull requests. Commit and pull request counts cover all time. Updated 2026-12-20.</desc>
+<desc id="desc">2998 contributions in 365 days, 158 publicly indexed commits, 7 non-fork public repositories and 11 public pull requests. Commit and pull request counts cover all time. Updated 2026-12-21.</desc>
 <rect width="1200" height="660" rx="18" fill="#14233b"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="32" y="48" font-size="28" fill="#edf3fc" font-weight="700" text-anchor="start">GitHub at a glance</text>
-<text x="1168" y="47" font-size="17" fill="#a8bad3" font-weight="400" text-anchor="end">Updated 2026-12-20</text>
+<text x="1168" y="47" font-size="17" fill="#a8bad3" font-weight="400" text-anchor="end">Updated 2026-12-21</text>
 <rect x="28" y="80" width="268" height="128" rx="10" fill="#1d304d"/>
-<text x="48" y="130" font-size="44" fill="#83b1ff" font-weight="700" text-anchor="start">2,930</text>
+<text x="48" y="130" font-size="44" fill="#83b1ff" font-weight="700" text-anchor="start">2,998</text>
 <text x="48" y="167" font-size="22" fill="#edf3fc" font-weight="600" text-anchor="start">Contributions</text>
 <text x="48" y="196" font-size="17" fill="#a8bad3" font-weight="400" text-anchor="start">Last 365 days</text>
 <rect x="320" y="80" width="268" height="128" rx="10" fill="#1d304d"/>
@@ -25,43 +25,43 @@
 <text x="42" y="293" font-size="18" fill="#a8bad3" font-weight="400" text-anchor="start">Monthly totals in the last 365 days</text>
 <rect x="42.0" y="528.0" width="43.8" height="2.0" rx="4" fill="#83b1ff" opacity="0.2"><title>2025-12: 0 contributions</title></rect>
 <text x="63.92307692307692" y="558" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">Dec</text>
-<rect x="95.8" y="524.1" width="43.8" height="5.9" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-01: 13 contributions</title></rect>
-<text x="117.76923076923076" y="514.1408450704225" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">13</text>
+<rect x="95.8" y="524.8" width="43.8" height="5.2" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-01: 13 contributions</title></rect>
+<text x="117.76923076923076" y="514.8322981366459" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">13</text>
 <text x="117.76923076923076" y="558" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">Jan</text>
-<rect x="149.7" y="438.1" width="43.8" height="91.9" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-02: 204 contributions</title></rect>
-<text x="171.6153846153846" y="428.056338028169" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">204</text>
+<rect x="149.7" y="448.9" width="43.8" height="81.1" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-02: 204 contributions</title></rect>
+<text x="171.6153846153846" y="438.90683229813664" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">204</text>
 <text x="171.6153846153846" y="558" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">Feb</text>
-<rect x="203.5" y="399.3" width="43.8" height="130.7" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-03: 290 contributions</title></rect>
-<text x="225.46153846153848" y="389.29577464788736" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">290</text>
+<rect x="203.5" y="414.7" width="43.8" height="115.3" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-03: 290 contributions</title></rect>
+<text x="225.46153846153848" y="404.72049689440996" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">290</text>
 <text x="225.46153846153848" y="558" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">Mar</text>
-<rect x="257.4" y="443.0" width="43.8" height="87.0" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-04: 193 contributions</title></rect>
-<text x="279.30769230769226" y="433.01408450704224" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">193</text>
+<rect x="257.4" y="453.3" width="43.8" height="76.7" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-04: 193 contributions</title></rect>
+<text x="279.30769230769226" y="443.27950310559004" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">193</text>
 <text x="279.30769230769226" y="558" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">Apr</text>
-<rect x="311.2" y="515.6" width="43.8" height="14.4" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-05: 32 contributions</title></rect>
-<text x="333.15384615384613" y="505.5774647887324" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">32</text>
+<rect x="311.2" y="517.3" width="43.8" height="12.7" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-05: 32 contributions</title></rect>
+<text x="333.15384615384613" y="507.27950310559004" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">32</text>
 <text x="333.15384615384613" y="558" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">May</text>
-<rect x="365.1" y="338.0" width="43.8" height="192.0" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-06: 426 contributions</title></rect>
-<text x="387.0" y="328.0" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">426</text>
+<rect x="365.1" y="360.7" width="43.8" height="169.3" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-06: 426 contributions</title></rect>
+<text x="387.0" y="350.6583850931677" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">426</text>
 <text x="387.0" y="558" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">Jun</text>
-<rect x="418.9" y="347.0" width="43.8" height="183.0" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-07: 406 contributions</title></rect>
-<text x="440.8461538461538" y="337.01408450704224" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">406</text>
+<rect x="418.9" y="368.6" width="43.8" height="161.4" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-07: 406 contributions</title></rect>
+<text x="440.8461538461538" y="358.6086956521739" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">406</text>
 <text x="440.8461538461538" y="558" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">Jul</text>
-<rect x="472.8" y="427.7" width="43.8" height="102.3" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-08: 227 contributions</title></rect>
-<text x="494.6923076923077" y="417.6901408450704" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">227</text>
+<rect x="472.8" y="439.8" width="43.8" height="90.2" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-08: 227 contributions</title></rect>
+<text x="494.6923076923077" y="429.76397515527947" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">227</text>
 <text x="494.6923076923077" y="558" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">Aug</text>
-<rect x="526.6" y="349.7" width="43.8" height="180.3" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-09: 400 contributions</title></rect>
-<text x="548.5384615384615" y="339.71830985915494" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">400</text>
+<rect x="526.6" y="371.0" width="43.8" height="159.0" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-09: 400 contributions</title></rect>
+<text x="548.5384615384615" y="360.9937888198758" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">400</text>
 <text x="548.5384615384615" y="558" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">Sep</text>
-<rect x="580.5" y="468.3" width="43.8" height="61.7" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-10: 137 contributions</title></rect>
-<text x="602.3846153846154" y="458.2535211267606" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">137</text>
+<rect x="580.5" y="475.5" width="43.8" height="54.5" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-10: 137 contributions</title></rect>
+<text x="602.3846153846154" y="465.54037267080747" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">137</text>
 <text x="602.3846153846154" y="558" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">Oct</text>
-<rect x="634.3" y="445.7" width="43.8" height="84.3" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-11: 187 contributions</title></rect>
-<text x="656.2307692307692" y="435.71830985915494" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">187</text>
+<rect x="634.3" y="455.7" width="43.8" height="74.3" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-11: 187 contributions</title></rect>
+<text x="656.2307692307692" y="445.6645962732919" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">187</text>
 <text x="656.2307692307692" y="558" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">Nov</text>
-<rect x="688.2" y="343.0" width="43.8" height="187.0" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-12: 415 contributions</title></rect>
-<text x="710.0769230769231" y="332.9577464788732" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">415</text>
+<rect x="688.2" y="338.0" width="43.8" height="192.0" rx="4" fill="#83b1ff" opacity="0.9"><title>2026-12: 483 contributions</title></rect>
+<text x="710.0769230769231" y="328.0" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">483</text>
 <text x="710.0769230769231" y="558" font-size="16" fill="#a8bad3" font-weight="400" text-anchor="middle">Dec</text>
-<text x="42" y="596" font-size="18" fill="#a8bad3" font-weight="400" text-anchor="start">195 active days · 2025-12-21 — 2026-12-20</text>
+<text x="42" y="596" font-size="18" fill="#a8bad3" font-weight="400" text-anchor="start">196 active days · 2025-12-22 — 2026-12-21</text>
 <text x="806" y="264" font-size="26" fill="#edf3fc" font-weight="700" text-anchor="start">Repository languages</text>
 <text x="806" y="293" font-size="18" fill="#a8bad3" font-weight="400" text-anchor="start">Main language · non-fork repos</text>
 <text x="806" y="340" font-size="19" fill="#edf3fc" font-weight="400" text-anchor="start">Go</text>
